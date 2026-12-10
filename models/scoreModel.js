@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 const scoreSchema = mongoose.Schema({
-  student: [{ type: mongoose.Schema.Types.ObjectId, ref: "studentInfo" }],
+  student: [{ type: mongoose.Schema.Types.ObjectId, ref: "studentsInfo" }],
   course: [{ type: mongoose.Schema.Types.ObjectId, ref: "course" }],
   caScore: {
     type: Number,

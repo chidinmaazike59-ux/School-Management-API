@@ -7,13 +7,15 @@ try {
   desciption: req.body.description
   }
   const course = await courseModel.create(data)
+ 
   res.status(201).json({
     message:"Course created succesfully",
     data: course
   })
 } catch (error) {
   res.status(500).json({
-    message:"Something went wrong"
+    message:"Something went wrong",
+    error: error.message
   })
   
 }
